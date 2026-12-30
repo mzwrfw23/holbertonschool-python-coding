@@ -2,3 +2,4 @@
 
 - 0-print.py: prints "Programming is like building a multilingual puzzle followed by a new line.
 - 1-edges.py: prints the first 3 letters, the last 2 letters and the middle of a word.
+- 2-positive_or_negative.py: prints whether a random number is positive, zero or negative.
