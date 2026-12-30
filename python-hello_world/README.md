@@ -6,3 +6,4 @@
 - 3-last_digit.py: prints the last digit of a random number and compares it with 5 and 0.
 - 4-print_hexa.py: prints all numbers from 0 to 98 in decimal and hexadecimal.
 - 5-print_comb2.py: prints numbers from 00 to 99, separated by a comma and a space.
+- 6-print_comb3.py: prints all combinations of two different digits in ascending order.
