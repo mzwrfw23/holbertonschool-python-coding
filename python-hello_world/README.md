@@ -8,3 +8,4 @@
 - 5-print_comb2.py: prints numbers from 00 to 99, separated by a comma and a space.
 - 6-print_comb3.py: prints all combinations of two different digits in ascending order.
 - 7-add.py: function that adds two integers and returns the result.
+- 8-pow.py: function that computes a to the power of b and returns the value.
