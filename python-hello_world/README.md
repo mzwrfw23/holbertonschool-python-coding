@@ -4,3 +4,4 @@
 - 1-edges.py: prints the first 3 letters, the last 2 letters and the middle of a word.
 - 2-positive_or_negative.py: prints whether a random number is positive, zero or negative.
 - 3-last_digit.py: prints the last digit of a random number and compares it with 5 and 0.
+- 4-print_hexa.py: prints all numbers from 0 to 98 in decimal and hexadecimal.
